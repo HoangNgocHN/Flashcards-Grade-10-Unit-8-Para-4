@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unit 8 – Paragraph 1 · Flashcards</title>
+
+  <!-- ─────────────────────────────────────────────
+       Google Fonts: 2 font families được import
+       - Playfair Display: dùng cho tiêu đề, tên từ
+       - DM Sans: dùng cho toàn bộ nội dung còn lại
+  ───────────────────────────────────────────── -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Liên kết file CSS ngoài -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ─────────────────────────────────────────────
+       #app là điểm gắn kết (mount point) duy nhất.
+       Toàn bộ giao diện thẻ (header, tabs, card,
+       nút điều hướng...) được JavaScript tạo ra
+       động và chèn VÀO đây — không có HTML cứng nào
+       khác trong <body>.
+  ───────────────────────────────────────────── -->
+  <div id="app"></div>
+
+  <!-- Liên kết file JS ngoài — đặt cuối <body>
+       để toàn bộ DOM đã tải xong trước khi script chạy -->
+  <script src="script.js"></script>
+
+</body>
+</html>
